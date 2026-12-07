@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuit: one room a day</title>
+<meta name="description" content="One room a day. Tiny steps you can finish. Nothing is overdue. A gentle cleaning app for Android.">
+<meta property="og:title" content="Circuit: one room a day">
+<meta property="og:description" content="One room a day. Tiny steps you can finish. Nothing is overdue.">
+<meta property="og:image" content="https://cea2520.github.io/circuit/feature.jpg">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#f3efe7; --card:#fffcf4; --ink:#1c1a16; --muted:#5f5b50; --green:#1b6b45; --rust:#c06a45; --line:#e0d9c8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:0 1.1rem; }
+  header { padding:2rem 0 1rem; text-align:center; }
+  header img.icon { width:88px; height:88px; border-radius:20px; }
+  h1 { font:700 2.4rem/1.15 Georgia,"Times New Roman",serif; margin:.6rem 0 .3rem; }
+  .tag { font-size:1.25rem; color:var(--green); margin:.2rem 0 1rem; font-weight:600; }
+  h2 { font:700 1.6rem/1.25 Georgia,serif; margin:2.4rem 0 .8rem; }
+  .hero { width:100%; border-radius:16px; display:block; margin:1rem 0; }
+  .btn { display:inline-block; background:var(--green); color:#fff; text-decoration:none; font-weight:700; padding:.9rem 1.6rem; border-radius:999px; font-size:1.1rem; }
+  .btn:focus,.btn:hover { background:#14543a; }
+  .cta { text-align:center; margin:1.2rem 0; }
+  ol.steps { padding-left:0; list-style:none; counter-reset:s; }
+  ol.steps li { counter-increment:s; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:.9rem 1rem .9rem 3.4rem; margin:.7rem 0; position:relative; }
+  ol.steps li::before { content:counter(s); position:absolute; left:1rem; top:.8rem; width:1.7rem; height:1.7rem; border-radius:50%; background:var(--green); color:#fff; text-align:center; font-weight:700; line-height:1.7rem; }
+  ul.list { padding-left:1.2rem; } ul.list li { margin:.4rem 0; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.8rem; }
+  .shots figure { margin:0; } .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--line); display:block; }
+  .shots figcaption { font-size:.9rem; color:var(--muted); text-align:center; margin-top:.4rem; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.1rem 1.2rem; }
+  footer { margin:3rem 0 2rem; text-align:center; color:var(--muted); font-size:.95rem; }
+  a { color:var(--green); }
+  .btn { color:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="icon.png" alt="Circuit app icon">
+    <h1>Circuit</h1>
+    <p class="tag">One room a day. Tiny steps you can finish. Nothing is overdue.</p>
+    <p>A calm cleaning routine for Android, for the days the whole house feels like too much.</p>
+    <p class="cta"><a class="btn" href="#join">Join the test</a></p>
+  </header>
+
+  <img class="hero" src="feature.jpg" alt="Circuit. One room at a time." width="1024" height="500">
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>Pick the rooms you actually have.</li>
+    <li>Each room is one day in a loop. Open today's room.</li>
+    <li>Check off small steps. Stop whenever you want.</li>
+    <li>Skipped steps come back the next time that room comes around. Nothing is marked overdue.</li>
+  </ol>
+
+  <div class="shots">
+    <figure><img src="01-choose-rooms.jpg" alt="Choose your rooms screen" loading="lazy"><figcaption>Choose your rooms</figcaption></figure>
+    <figure><img src="02-today.jpg" alt="Today screen showing the Entryway with low and high energy lists" loading="lazy"><figcaption>One room today</figcaption></figure>
+    <figure><img src="03-focus.jpg" alt="Focus screen showing a single step with a Done button" loading="lazy"><figcaption>One step at a time</figcaption></figure>
+  </div>
+
+  <h2>What you get</h2>
+  <ul class="list">
+    <li>A short list for low-energy days, and a longer one for more energy</li>
+    <li>Focus mode: one step on screen, with an optional 5-minute timer</li>
+    <li>Rest days and deep-clean days, if you want them</li>
+    <li>Hide steps that are not yours, and add your own</li>
+  </ul>
+
+  <h2>Price</h2>
+  <p>Free, with one small banner ad. A one-time purchase removes ads for good. No subscription.</p>
+
+  <h2 id="join">Join the test</h2>
+  <div class="box">
+    <p>Circuit is not on Google Play yet. I am looking for Android testers for a short test before launch.</p>
+    <ol>
+      <li>Email <a href="mailto:circuitapp.help@gmail.com?subject=Circuit%20tester">circuitapp.help@gmail.com</a> with the subject "Circuit tester".</li>
+      <li>In the email, include the Google account email you use on your Android phone.</li>
+      <li>I will send you a link to install the test version.</li>
+    </ol>
+    <p class="cta"><a class="btn" href="mailto:circuitapp.help@gmail.com?subject=Circuit%20tester">Email to join</a></p>
+  </div>
+
+  <footer>
+    <p><a href="https://cea2520.github.io/circuit-privacy/">Privacy policy</a> · <a href="mailto:circuitapp.help@gmail.com">Contact</a> · <a href="https://cea2520.github.io/">Developer page</a></p>
+  </footer>
+</div>
+</body>
+</html>
